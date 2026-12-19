@@ -15,7 +15,7 @@ public class Login extends JFrame implements ActionListener{
     JPasswordField pinTextField;
 
     Login() {
-        setTitle("Bank Management System");
+        setTitle("ATM Simulator System");
 
         setLayout(null);
 
