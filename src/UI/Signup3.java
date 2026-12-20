@@ -1,7 +1,6 @@
 package UI;
 
 import javax.swing.*;
-import javax.swing.colorchooser.ColorSelectionModel;
 
 import Conne.Conn;
 
