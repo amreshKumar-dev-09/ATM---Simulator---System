@@ -5,10 +5,8 @@ import javax.swing.*;
 import Conne.Conn;
 
 import java.awt.*;
-import java.util.*;
 import java.awt.event.*;
 
-import services.*;
 
 public class Signup2 extends JFrame implements ActionListener{
 
@@ -25,7 +23,7 @@ public class Signup2 extends JFrame implements ActionListener{
 
         setTitle("NEW ACCOUNT APPLICATION FORM - PAGE 2");
 
-        JLabel additionalDetails = new JLabel("Page 1: Additional Details");
+        JLabel additionalDetails = new JLabel("Page 2: Additional Details");
         additionalDetails.setFont(new Font("Raleway", Font.BOLD, 22));
         additionalDetails.setBounds(290, 80, 400, 30);
         add(additionalDetails);
