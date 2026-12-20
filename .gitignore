@@ -25,3 +25,19 @@ replay_pid*
 
 !lib/
 !lib/mysql-connector-j-26.7.0.jar
+
+# Database credentials
+.env
+.env.*
+*.properties
+
+# Compiled files
+out/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
