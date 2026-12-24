@@ -76,7 +76,7 @@ public class PinChange extends JFrame implements ActionListener{
         if(ae.getSource() == change){
 
             try{
-            String npin = pin.getText();
+             String npin = pin.getText();
              String rpin = repin.getText();
 
                 if(!npin.equals(rpin)){
