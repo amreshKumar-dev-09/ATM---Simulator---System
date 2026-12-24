@@ -52,7 +52,7 @@ public class BalanceEnquiry extends JFrame implements ActionListener {
 
         JLabel text = new JLabel("Your Currnet Account Balance is Rs " + balance);
         text.setForeground(Color.WHITE);
-        text.setBounds(170, 300, 400, 30); 
+        text.setBounds(170, 300, 400, 30);
         image.add(text);
 
 
