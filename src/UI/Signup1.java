@@ -209,7 +209,7 @@ public class Signup1 extends JFrame implements ActionListener{
             else{
              Conn c = new Conn();
              String query = "Insert into signup values('" + formno + "', '"+name+"', '"+fname+"', '"+dob+"', '"+gender+"', '"+email+"', '"+ms+"', '"+address+"', '"+city+"', '"+state+"', '"+pin+"')";     
-             c.s.executeUpdate(query);     
+             c.s.executeUpdate(query);
              setVisible(false);
              new Signup2(formno).setVisible(true);
             }
@@ -219,7 +219,6 @@ public class Signup1 extends JFrame implements ActionListener{
             System.out.println(e);
         }
 
-       
 
     }
 
